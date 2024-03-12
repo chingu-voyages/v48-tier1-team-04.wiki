@@ -14,5 +14,5 @@ Here some examples:
 All the coding for solving the issue will be made only in the branch.
 
 ## 4. Pull request and peer revision.
-Once the issue is resolved a new pull request will be created. This pull request has to be reviewed and approved by the developers before mergin to the main branch.
+Once the issue is resolved a new pull request will be created. This pull request has to be reviewed and approved by the developers before merging to the main branch.
 
